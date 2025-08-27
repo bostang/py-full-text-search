@@ -32,7 +32,7 @@ Untuk memulai proyek ini, pastikan Anda telah menginstal **Python 3.7+**. Kemudi
 1. **Clone repositori ini:**
 
     ```bash
-    git clone [URL_REPOSITORI_ANDA]
+    git clone https://github.com/bostang/py-full-text-search
     cd py-full-text-search
     ```
 
