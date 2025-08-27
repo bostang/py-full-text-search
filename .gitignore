@@ -1,0 +1,6 @@
+/venv/
+/incidents/
+/incident_index/
+src/__pycache__/
+src/search_engine/__pycache__
+.incidents_agregated/*

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pencarian Insiden</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='../static/css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Pencarian Insiden & Workaround</h1>
+        <form action="/search" method="GET">
+            <input type="text" name="q" placeholder="Cari insiden, workaround, atau error..." autofocus>
+            <button type="submit">Cari</button>
+        </form>
+    </div>
+</body>
+</html>

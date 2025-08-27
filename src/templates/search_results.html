@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasil Pencarian untuk "{{ query }}"</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Hasil Pencarian</h1>
+        <p>Menampilkan hasil untuk: <strong>{{ query }}</strong></p>
+
+        {% if results %}
+            <div class="results-list">
+                {% for result in results %}
+                <div class="result-item">
+                    <h3><a href="{{ url_for('show_incident_detail', incident_id=result.incident_id) }}">{{ result.incident_id }}</a></h3>
+                    <p><strong>Ringkasan:</strong> {{ result.summary }}</p>
+                    <p><strong>Catatan:</strong> {{ result.notes_highlight | safe }}</p>
+                </div>
+                {% endfor %}
+            </div>
+        {% else %}
+            <p>Tidak ada hasil yang ditemukan untuk "{{ query }}".</p>
+        {% endif %}
+
+        <br>
+        <a href="/">Kembali ke Pencarian</a>
+    </div>
+</body>
+</html>
